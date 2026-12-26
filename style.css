@@ -1,0 +1,41 @@
+@font-face{font-family:"DM Serif Display";src:url(fonts/DMSerifDisplay.woff2);font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/Montserrat.woff2);font-weight:100 900;font-display:swap}
+:root{--ink:#22302b;--soft:#52605a;--green:#2f5d50;--line:#d9dfdb;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+::selection{background:var(--green);color:#fff}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Montserrat,"Segoe UI",sans-serif}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.1rem,1.5rem + 2.6vw,3.4rem)}h2{font-size:1.6rem;margin:2.75rem 0 .75rem}
+p{margin:0 0 1rem;text-wrap:pretty}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px}
+header a{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+header img{width:36px;height:36px;border-radius:9px}
+.photo{display:block;width:100%;height:min(58svh,115vw);object-fit:cover}
+figure{margin:1.5rem -20px 1.75rem}figure img{display:block;width:100%;height:auto;max-height:78svh;object-fit:cover}
+figcaption{padding:.6rem 20px 0;font-size:.875rem;line-height:1.5;color:var(--soft)}figcaption small{display:block;font-size:.8125rem}figcaption small a{color:inherit}
+.photo.top{object-position:50% 0}
+.text{padding:26px 20px 56px;max-width:660px}
+.ad{color:var(--soft);font-size:.875rem;margin:.75rem 0 1.25rem}
+.lead{font-size:1.17rem;line-height:1.55}
+ol,ul{margin:0 0 1rem;padding-left:1.35rem}li{margin:.45rem 0;padding-left:.2rem}li::marker{color:var(--green);font-weight:600}
+dl{margin:0 0 1rem}dl div{padding:.7rem 0;border-bottom:1px solid var(--line)}dt{font-weight:600}dd{margin:0;color:var(--soft);font-variant-numeric:tabular-nums}
+.button{display:block;text-align:center;background:var(--green);color:#fff;font-weight:600;text-decoration:none;padding:15px 22px;border-radius:10px;margin:1.1rem 0 .75rem}
+.button:hover{background:#244a40}
+h3{font-size:1.25rem;margin:1.75rem 0 .4rem}
+.small{color:var(--soft);font-size:.875rem}
+.more{list-style:none;padding:0}.more li{padding:0}.more a{display:block;padding:.45rem 0}
+footer{padding:28px 20px 40px;border-top:1px solid var(--line);color:var(--soft);font-size:.875rem}footer p{max-width:68ch}
+.ideas{padding:8px 20px 40px;display:grid;gap:44px}
+.ideas a{display:block;color:var(--ink);text-decoration:none}.ideas img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.ideas h2{margin:.9rem 0 .35rem}.ideas a:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}.ideas p{margin:0;color:var(--soft)}
+.intro{padding:22px 20px 30px;max-width:760px}
+@media(min-width:900px){
+header{padding:14px 40px}
+.page{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr)}
+.page .photo{position:sticky;top:0;height:100vh}
+.text{padding:56px 40px 80px clamp(40px,5vw,84px);max-width:760px}.button{display:inline-block}
+figure{margin-inline:0}figcaption{padding-inline:0}
+.intro{padding:40px 40px 44px}.ideas{padding:0 40px 72px;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 32px}footer{padding:32px 40px 48px}}
